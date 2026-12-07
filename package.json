@@ -24,7 +24,7 @@
     "mod:tidy": "hugo mod tidy",
     "mod:vendor": "rimraf _vendor && hugo mod vendor",
     "postinstall": "echo TODO: add postinstall instructions",
-    "test": "pnpm build:example",
+    "test": "pnpm build:example && node --test scripts/test-csp-ports.mjs",
     "upgrade": "pnpm dlx npm-check-updates -u && pnpm mod:update",
     "prepare": "node .husky/install.mjs"
   },
