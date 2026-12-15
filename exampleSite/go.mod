@@ -2,4 +2,4 @@ module github.com/gethinode/mod-csp/exampleSite
 
 go 1.19
 
-require github.com/gethinode/mod-csp v1.0.18 // indirect
+require github.com/gethinode/mod-csp v1.0.21 // indirect
